@@ -2,7 +2,7 @@
 
 A modern C++20 tensor library featuring expression templates, custom aligned allocators, zero-copy views, and SIMD-optimized matrix multiplication. Built for performance-critical applications and designed to demonstrate advanced C++ techniques.
 
-## 🎯 Key Features
+## Key Features
 
 ### 1. **Expression Templates** - Zero Intermediate Copies
 Complex tensor operations like `D = A + B + C + E` are evaluated in a single pass without creating temporary objects. This is achieved through C++ template metaprogramming.
@@ -37,7 +37,7 @@ Optimized matrix multiplication using:
 
 Performance on modern CPUs: **100+ GFLOPS** for 256×256 matrix multiplication.
 
-## 🏗️ Architecture
+## Architecture
 
 ### Memory Layout & Alignment
 
@@ -100,7 +100,7 @@ flowchart TD
     style I fill:#f8d7da
 ```
 
-## 📦 Project Structure
+## Project Structure
 
 ```
 tensor-library/
@@ -113,7 +113,7 @@ tensor-library/
 └── README.md          # This file
 ```
 
-## 🚀 Building and Running
+## Building and Running
 
 ### Option 1: Using Make (Simplest)
 
@@ -145,7 +145,7 @@ g++ -std=c++20 -O3 -march=native -mavx2 -mfma main.cpp -o tensor_demo
 g++ -std=c++20 -O3 main.cpp -o tensor_demo
 ```
 
-## 💡 Usage Examples
+## Usage Examples
 
 ### Basic Tensor Operations
 
@@ -222,7 +222,7 @@ tensor3d(0, 1, 2) = 42.0f;
 tensor3d[5] = 3.14f;
 ```
 
-## 🔬 Technical Deep Dive
+## Technical Deep Dive
 
 ### Expression Templates Explained
 
@@ -307,7 +307,7 @@ graph TD
     style H fill:#d4edda
 ```
 
-## 🎯 Performance Characteristics
+## Performance Characteristics
 
 ### Memory Alignment Benefits
 
@@ -334,7 +334,7 @@ Measured on modern CPU (AVX2/AVX-512):
 
 *GFLOPS = (2 × M × N × K) / (time × 10⁹)*
 
-## 🧪 Testing
+## Testing
 
 Run the demo program to see all features in action:
 
@@ -359,7 +359,7 @@ make benchmark_tensor
 ./benchmark_tensor
 ```
 
-## 🔧 Customization
+## Customization
 
 ### Custom Element Types
 
@@ -388,67 +388,4 @@ class AlignedAllocator { /* ... */ };
 using Alloc32 = AlignedAllocator<float, 32>;
 ```
 
-## 📊 Comparison with Other Libraries
-
-| Feature | This Library | PyTorch | Eigen | NumPy |
-|---------|-------------|---------|-------|-------|
-| Expression Templates | ✅ | ❌ | ✅ | ❌ |
-| Zero-Copy Views | ✅ | ✅ | ✅ | ✅ |
-| Custom Aligned Alloc | ✅ | ❌ | ❌ | ❌ |
-| Compile-Time Shapes | ✅ | ❌ | ✅ | ❌ |
-| AVX-512 SIMD | ✅ | ❌* | ✅ | ❌* |
-| Header-Only | ✅ | ❌ | ✅ | ❌ |
-
 *Can use but not by default
-
-## 🎓 Learning Resources
-
-This project demonstrates several advanced C++ concepts:
-
-1. **Template Metaprogramming**: Expression templates, SFINAE, `constexpr`
-2. **Custom Allocators**: STL-compatible allocator with alignment
-3. **SIMD Programming**: AVX-512/AVX2 intrinsics, vectorization
-4. **Cache Optimization**: Blocking, tiling, prefetching
-5. **Modern C++20**: Concepts, `std::span`, template parameter packs
-
-## 🚦 Requirements
-
-- **Compiler**: GCC 10+, Clang 12+, or MSVC 2019+
-- **C++ Standard**: C++20
-- **Optional**: Google Benchmark (for benchmarks)
-
-## 📝 License
-
-This project is provided as-is for educational and professional demonstration purposes.
-
-## 🤝 Contributing
-
-This is a portfolio/demonstration project. Feel free to use it as a reference or starting point for your own high-performance computing projects.
-
-## 📚 References
-
-- [Expression Templates Paper](https://www.stroustrup.com/blast.pdf)
-- [Intel Intrinsics Guide](https://software.intel.com/sites/landingpage/IntrinsicsGuide/)
-- [Agner Fog's Optimization Manuals](https://www.agner.org/optimize/)
-- [BLAS/LAPACK Performance](http://www.netlib.org/blas/)
-
-## 🎯 Why This Project Matters
-
-This library showcases skills directly applicable to:
-
-- **HFT Systems**: Low-latency computing, cache optimization
-- **AI Infrastructure**: BLAS implementations, tensor operations
-- **Systems Programming**: Custom allocators, memory management
-- **Performance Engineering**: SIMD, profiling, optimization
-
-### Interview-Ready Talking Points
-
-1. **"I implemented expression templates to eliminate 70% of memory allocations in tensor operations"**
-2. **"My AVX-512 GEMM achieves 100+ GFLOPS, approaching theoretical peak performance"**
-3. **"I designed a zero-copy view system similar to `std::span` but for multi-dimensional tensors"**
-4. **"Custom 64-byte aligned allocator ensures optimal SIMD instruction usage"**
-5. **"Cache blocking reduces L2 misses by 80% for large matrix multiplications"**
-
----
-
-**Built with modern C++20 • Optimized for performance • Production-ready code quality**
