@@ -1,0 +1,27 @@
+# Build artifacts
+*.o
+*.a
+*.so
+*.exe
+tensor_demo
+benchmark_tensor
+
+# Build directories
+build/
+cmake-build-*/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Profiling data
+*.prof
+perf.data*
+callgrind.out.*
