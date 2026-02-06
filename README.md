@@ -1,6 +1,6 @@
-# High-Performance Tensor Library
+# TensorLib
 
-A modern C++20 tensor library featuring expression templates, custom aligned allocators, zero-copy views, and SIMD-optimized matrix multiplication. Built for performance-critical applications.
+A tensor library featuring expression templates, custom aligned allocators, zero-copy views, and SIMD-optimized matrix multiplication. Built for performance-critical applications.
 
 ## Key Features
 
